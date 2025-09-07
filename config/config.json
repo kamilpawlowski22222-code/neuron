@@ -1,0 +1,48 @@
+{
+  "profiles": {
+    "active": "default",
+    "items": {
+      "default": {
+        "name": "default",
+        "paths": {
+          "root": "profiles/default",
+          "raw": "profiles/default/data/raw",
+          "processed": "profiles/default/data/processed",
+          "audio": "profiles/default/audio",
+          "models": "profiles/default/models",
+          "exports": "profiles/default/exports"
+        },
+        "llm": {
+          "name": "distilgpt2",
+          "repo_id": "distilgpt2",
+          "local_dir": "main_models/distilgpt2",
+          "hf_token": ""
+        },
+        "training": {
+          "device": "cuda",
+          "batch_size": 8,
+          "epochs": 1,
+          "lr": 5e-5,
+          "warmup_steps": 100,
+          "gradient_clip": 1.0,
+          "block_size": 256,
+          "val_ratio": 0.1,
+          "mixed_precision": true,
+          "save_every_steps": 500
+        },
+        "prediction": {
+          "top_k": 5,
+          "temperature": 0.8,
+          "max_new_tokens": 32
+        },
+        "audio": {
+          "language": "pl",
+          "whisper_model": "base"
+        },
+        "eval": {
+          "top_k": 5
+        }
+      }
+    }
+  }
+}

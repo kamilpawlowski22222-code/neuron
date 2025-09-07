@@ -1,0 +1,21 @@
+{
+    "llm": {
+        "name": "distilgpt2",
+        "local_dir": "main_models/distilgpt2"
+    },
+    "training": {
+        "batch_size": 8,
+        "epochs": 2,
+        "learning_rate": 5e-05,
+        "device": "cpu"
+    },
+    "prediction": {
+        "top_k": 5,
+        "temperature": 0.8,
+        "context_window": 50
+    },
+    "audio": {
+        "model_size": "base",
+        "language": "pl"
+    }
+}
